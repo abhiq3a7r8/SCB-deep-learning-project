@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Testing / linting caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Model weights (large binaries, re-downloadable)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.bin
+
+# Ultralytics / training artifacts
+runs/
+wandb/
+*.cache
+
+# Runtime output of the app
+snapshot.jpg
+transcript.txt
+topics.jsonl
+snapshots/
+
+# Datasets (not tracked: large and machine-local)
+# Re-create with: python scripts/make_test_split.py && python augment.py
+images/
+labels/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Logs
+*.log

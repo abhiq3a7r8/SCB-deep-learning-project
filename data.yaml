@@ -1,0 +1,13 @@
+# Dataset descriptor for Ultralytics YOLO.
+# Paths are relative to this file.
+# Re-create the test split with: python scripts/make_test_split.py
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: person
+  1: sleeping
+  2: using_phone
+  3: studying
+  4: standing
+  5: talking

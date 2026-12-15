@@ -1,0 +1,27 @@
+# Core web UI (app.py)
+streamlit>=1.53
+pandas
+
+# Detection training and inference (train.py, test.py, inference.py, augment.py)
+ultralytics
+torch
+opencv-python
+albumentations
+
+# Speech-to-text (transcribe.py imports `whisper`, i.e. openai-whisper)
+openai-whisper
+sounddevice
+silero-vad
+
+# Topic generation (summarize.py)
+transformers
+sentencepiece
+
+# Present in the recorded environment but not imported by any script
+faster-whisper
+
+# Numerical / array support
+numpy
+
+# For the exact versions this project was developed against, see
+# requirements.lock.txt (Python 3.14, Linux, CUDA 13 wheels).
