@@ -92,7 +92,7 @@ End-to-end recipe for rebuilding the project on another machine. Step 1 and
 the checks in step 3 need the saved archive (dataset and weights are not in
 git — see [Saving or moving this project](#saving-or-moving-this-project)).
 
-1. **Restore the project tree.** Unpack the archive (or clone the repo and
+1. **Restore the project tree.** Unpack the [archive](https://drive.google.com/drive/folders/184rLX-vJ7AZeGKVl6H4x6miz0L_0OlR3?usp=sharing) (or clone the repo and
    restore the data archive next to it) so the layout matches the table
    above. Keep `data.yaml`, `images/`, `labels/`, `models/best.pt` and
    `yolo26s.pt` in the same project root.
